@@ -4,7 +4,7 @@
 
 من **تك سكوب**.
 
-**التحميل:** [PrivacyChecker-1.3.apk](https://github.com/ahmedkasem108-jpg/privacy-checker/releases/latest/download/PrivacyChecker-1.3.apk) — 41 كيلوبايت، مش محتاج حساب ولا تسجيل.
+**التحميل:** [PrivacyChecker-1.3.apk](https://github.com/ahmedkasem108-jpg/privacy-checker/releases/latest/download/PrivacyChecker.apk) — 41 كيلوبايت، مش محتاج حساب ولا تسجيل.
 
 ![الشاشة الأساسية](screenshots/01-main.png)
 
