@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فاحص الخصوصية</string>
+    <string name="tagline">بيقرا إعدادات جهازك بس. مفيش نت، مفيش حساب، مفيش تتبع.</string>
+    <string name="rescan">افحص تاني</string>
+    <string name="show_system">ورّيني تطبيقات النظام كمان</string>
+    <string name="show_rest">ورّيني الباقي (كاميرا/ميكروفون/موقع)</string>
+    <string name="scanning">بيفحص…</string>
+    <string name="usage_grant">اسمح بإحصائيات الاستخدام</string>
+    <string name="usage_missing">عشان نعرف التطبيقات اللي اتفتحت في آخر ربع ساعة، محتاج إذن «إحصائيات الاستخدام» من إعدادات أندرويد.</string>
+    <string name="open_app_settings">افتح إعدادات التطبيق</string>
+    <string name="foot">أندرويد مابيسمحش لأي تطبيق عادي إنه يشوف بالظبط إيه اللي شغال في الخلفية، فالقسم ده بيوري اللي اتفتح في آخر ربع ساعة. الأقسام التانية بتقرا إعدادات الجهاز نفسه.</string>
+
+    <string name="hidden_title">الصلاحيات الخفية</string>
+    <string name="hidden_go">اعرف إيه هي، وأخطر حاجة ممكن تحصل ←</string>
+    <string name="hidden_worst">أخطر حاجة ممكن تحصل</string>
+    <string name="hidden_open_settings">افتح إعدادات الصلاحية</string>
+    <string name="hidden_show_system">ورّيني تطبيقات النظام كمان</string>
+    <string name="back">رجوع</string>
+</resources>

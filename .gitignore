@@ -1,0 +1,13 @@
+# ملفات محلية
+render/local.properties
+render/.gradle/
+render/build/
+.gradle/
+build/
+*.apk
+*.aab
+# مفاتيح توقيع — ممنوع تتدفع
+*.jks
+*.keystore
+keystore/
+*-password.txt

@@ -1,0 +1,39 @@
+plugins { id 'com.android.application' version '8.5.2' }
+
+android {
+    namespace 'com.techscope.privacycheck'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+
+    defaultConfig {
+        applicationId 'com.techscope.privacycheck'
+        minSdk 26
+        targetSdk 34
+        versionCode 4
+        versionName '1.2'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+            java.srcDirs = ['/workspace/privacycheck/app/src']
+            res.srcDirs = ['/workspace/privacycheck/app/res']
+        }
+    }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
